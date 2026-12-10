@@ -11,7 +11,7 @@
     "note": "Sale — reg. $1,840",
     "starting_at": false
   },
-  "display_status": "available_to_order",
+  "display_status": "burning_now",
   "summary": "The look of a fire that's been burning all season — aged, silvery oak, deep and lived-in.",
   "specs": {
     "Type": "Ventless gas log set",
@@ -31,7 +31,7 @@
   "finishes": [],
   "options": [],
   "features": [],
-  "active": false,
+  "active": true,
   "last_verified": null,
-  "notes_for_site_team": ""
+  "notes_for_site_team": "Back on the site: the Weathered Oak is one of the two ventless Grand Canyon sets burning on the log rack in the Buffalo Grove display room (18-inch top shelf, 24-inch bottom shelf; which shelf is which set is not confirmed yet). Confirmed by Charlie 2026-12-10. Price has not been converted to an average install price range yet."
 }
