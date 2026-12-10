@@ -11,7 +11,7 @@
     "note": "Included in your quote · financing available",
     "starting_at": false
   },
-  "display_status": "available_to_order",
+  "display_status": "burning_now",
   "summary": "Pale birch and a bright, lively flame — a lighter, brighter fire for a room that could use lifting.",
   "specs": {
     "Type": "Ventless gas log set",
@@ -31,7 +31,7 @@
   "finishes": [],
   "options": [],
   "features": [],
-  "active": false,
+  "active": true,
   "last_verified": null,
-  "notes_for_site_team": ""
+  "notes_for_site_team": "Back on the site: this is the white birch-look ventless set burning in the black herringbone box in the Buffalo Grove display room (confirmed by Charlie 2026-12-10). Price is still the old $840 figure and has not been converted to an average install price range yet."
 }
